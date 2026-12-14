@@ -31,9 +31,17 @@
 
 ## Screenshots
 
+**The 30-task dataset in Langfuse**
+
+![Langfuse dataset](langfuse-dataset.png)
+
 **Langfuse run comparison (v1, v2, v3)**
 
 ![Langfuse run comparison](langfuse-compare.png)
+
+**Judge validation against my hand labels (TPR / TNR)**
+
+![Judge validation](validate-judge.png)
 
 ## How to run
 
