@@ -83,6 +83,7 @@
 - **מה שעוד נכשל ב־v3:** c03 (עדיין מפספסת את חלק הבנזין), m05 (מפספסת את קריאת השירות RC-2025-05), m10 (עונה רק על הטווח ולא על ההספק), ו־y03 (טעות השופט שלמעלה).
 
 **קישור ציבורי להשוואת הריצות ב־Langfuse:**
+
  https://cloud.langfuse.com/project/cmx3phzgt01szad0erupffrg9/experiments/results?baseline=b3e4cfcc216f0fc8&c=57272b326a82c988&c=a420ad521bec8be4
 
 ![השוואת הריצות ב־Langfuse](langfuse-compare.png)
