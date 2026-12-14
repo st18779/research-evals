@@ -86,5 +86,6 @@
 
  https://cloud.langfuse.com/project/cmx3phzgt01szad0erupffrg9/experiments/results?baseline=b3e4cfcc216f0fc8&c=57272b326a82c988&c=a420ad521bec8be4
 
-![השוואת הריצות ב־Langfuse](langfuse-compare.png)
+**צילום מסך: השוואת הריצות ב־Langfuse (v1, v2, v3)**
 
+![השוואת הריצות ב־Langfuse](langfuse-compare.png)
